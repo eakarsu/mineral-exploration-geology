@@ -1,0 +1,30 @@
+{
+  "id": "mineral-exploration-geology",
+  "title": "Mineral Exploration Geology App",
+  "industry": "Agriculture & Natural Resources",
+  "industryId": "agriculture-natural-resources",
+  "specialization": "Mineral Exploration Geology",
+  "sourcePlatformGroup": "agriculture-resources-platform",
+  "sources": [
+    "AICropDiseasePestDetection",
+    "AIMineralExplorationGeology",
+    "AIWildlifeAntiPoachingOps",
+    "AIYieldPredictionMarketIntel"
+  ],
+  "featureCount": 292,
+  "candidateFeatureCount": 382,
+  "eliminatedSimilarFeatures": 90,
+  "evidenceCount": 733,
+  "aiPageCount": 39,
+  "sourceAIPageCount": 46,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 42,
+    "seededRows": 630
+  },
+  "visibleFeatureCount": 101,
+  "featureVisibilityMode": "seeded-or-ai"
+}
