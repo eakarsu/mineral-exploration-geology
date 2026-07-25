@@ -61,7 +61,7 @@
   },
   {
     "name": "AI Advisory Chat For Agronomists Gap AI",
-    "canonicalKey": "advisory agronomists ai chat for gap",
+    "canonicalKey": "advisory agronomist ai chat for gap",
     "aliases": [],
     "kinds": [
       "page"
@@ -105,7 +105,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:245",
+        "path": "backend/server.js:246",
         "route": "/ai-analyze",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -511,20 +511,6 @@
     "evidence": [
       {
         "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:71",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/AIEnvironmentalRiskPage.js",
-        "route": "/AIEnvironmentalRiskPage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "navigation",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/components/Sidebar.js:64",
         "route": "",
@@ -536,6 +522,20 @@
         "path": "frontend/src/pages/AIEnvironmentalRiskPage.js",
         "route": "/AIEnvironmentalRiskPage",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:71",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIEnvironmentalRiskPage.js",
+        "route": "/AIEnvironmentalRiskPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -560,17 +560,17 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/pages/AIEquipmentMaintenance.js",
-        "route": "/AIEquipmentMaintenance",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIForestryTimberManagement",
         "path": "client/src/pages/AIEquipmentMaintenance.jsx",
         "route": "/AIEquipmentMaintenance",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/AIEquipmentMaintenance.js",
+        "route": "/AIEquipmentMaintenance",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -615,6 +615,20 @@
       },
       {
         "kind": "navigation",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/components/Sidebar.js:54",
+        "route": "",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
+        "route": "/AIExecutiveBriefPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/components/Sidebar.js:66",
         "route": "",
@@ -640,20 +654,6 @@
         "path": "frontend/src/pages/AIExecutiveBriefPage.js",
         "route": "/AIExecutiveBriefPage",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/components/Sidebar.js:54",
-        "route": "",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
-        "route": "/AIExecutiveBriefPage",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -767,7 +767,7 @@
   },
   {
     "name": "AI Geophysics Interp",
-    "canonicalKey": "ai geophysics interp",
+    "canonicalKey": "ai geophysic interp",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -791,7 +791,7 @@
   },
   {
     "name": "AI Geophysics Interpretation Page",
-    "canonicalKey": "ai geophysics interpretation",
+    "canonicalKey": "ai geophysic interpretation",
     "aliases": [],
     "kinds": [
       "page"
@@ -1657,7 +1657,7 @@
   },
   {
     "name": "AI Species Id From Image",
-    "canonicalKey": "ai from id image species",
+    "canonicalKey": "ai from id image specy",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -1681,7 +1681,7 @@
   },
   {
     "name": "AI Species Id Page",
-    "canonicalKey": "ai id species",
+    "canonicalKey": "ai id specy",
     "aliases": [],
     "kinds": [
       "page"
@@ -2040,7 +2040,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:446",
+        "path": "backend/server.js:447",
         "route": "/api/crop-diseases/analyze-image",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -2241,7 +2241,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/server.js:175",
+        "path": "backend/server.js:177",
         "route": "*",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -2269,9 +2269,37 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:55",
+        "path": "frontend/src/App.tsx:51",
         "route": "/*",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:146",
+        "route": "*",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:160",
+        "route": "/*",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "client/src/App.jsx:113",
+        "route": "*",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "frontend/src/App.js:66",
+        "route": "*",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -2314,34 +2342,6 @@
         "path": "frontend/src/App.js:158",
         "route": "/*",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:146",
-        "route": "*",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:160",
-        "route": "/*",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "client/src/App.jsx:113",
-        "route": "*",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "frontend/src/App.js:66",
-        "route": "*",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -2474,6 +2474,59 @@
     ]
   },
   {
+    "name": "Assess",
+    "canonicalKey": "assess",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/assess",
+      "/cases/:id/assess"
+    ],
+    "sourceProjects": [
+      "AIFisheriesAquacultureManager",
+      "AIMiningOperationsOptimizer",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "backend/src/routes/environmentalCompliance.js:61",
+        "route": "/:id/assess",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:113",
+        "route": "/cases/:id/assess",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:213",
+        "route": "/cases/:id/assess",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:213",
+        "route": "/cases/:id/assess",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "Attachments",
     "canonicalKey": "attachment",
     "aliases": [],
@@ -2511,6 +2564,20 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/_crudFactory.js:146",
+        "route": "/:id/attachments",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/_crudFactory.js:156",
+        "route": "/:id/attachments",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/_crudFactory.js:146",
         "route": "/:id/attachments",
@@ -2536,20 +2603,40 @@
         "path": "backend/routes/_crudFactory.js:161",
         "route": "/:id/attachments",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Attempts",
+    "canonicalKey": "attempt",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/outbox/:id/attempts"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/_crudFactory.js:146",
-        "route": "/:id/attachments",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/_crudFactory.js:156",
-        "route": "/:id/attachments",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -2660,6 +2747,34 @@
       },
       {
         "kind": "navigation",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/components/Sidebar.js:41",
+        "route": "",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:110",
+        "route": "/audit-log",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/Dashboard.js:23",
+        "route": "/audit-log",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/AuditLogPage.js",
+        "route": "/AuditLogPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/components/Sidebar.js:48",
         "route": "",
@@ -2713,34 +2828,6 @@
         "path": "frontend/src/pages/AuditLogPage.js",
         "route": "/AuditLogPage",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/components/Sidebar.js:41",
-        "route": "",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:110",
-        "route": "/audit-log",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/Dashboard.js:23",
-        "route": "/audit-log",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/AuditLogPage.js",
-        "route": "/AuditLogPage",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -2842,6 +2929,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/_crudFactory.js:96",
+        "route": "/bulk-import",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/_crudFactory.js:96",
         "route": "/bulk-import",
@@ -2853,13 +2947,6 @@
         "path": "backend/routes/_crudFactory.js:101",
         "route": "/bulk-import",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/_crudFactory.js:96",
-        "route": "/bulk-import",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -2971,6 +3058,70 @@
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/pages/CameraTrapsPage.js",
         "route": "/CameraTrapsPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Cases",
+    "canonicalKey": "case",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases"
+    ],
+    "sourceProjects": [
+      "AIFisheriesAquacultureManager",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:50",
+        "route": "/cases",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:60",
+        "route": "/cases",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -3099,7 +3250,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:434",
+        "path": "backend/server.js:435",
         "route": "/api/ai/chat",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -3254,7 +3405,7 @@
   },
   {
     "name": "Co Op Aggregation And Joint Sales Gap Non",
-    "canonicalKey": "aggregation and co gap joint non op sales",
+    "canonicalKey": "aggregation and co gap joint non op sale",
     "aliases": [],
     "kinds": [
       "page"
@@ -3338,34 +3489,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
-        "route": "/CodexCustomVizFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
-        "route": "/CodexCustomVizFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
-        "route": "/CodexCustomVizFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
-        "route": "/CodexCustomVizFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
         "route": "/CodexCustomVizFeature",
@@ -3391,12 +3514,40 @@
         "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
         "route": "/CodexCustomVizFeature",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/CodexCustomVizFeature.jsx",
+        "route": "/CodexCustomVizFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
   {
     "name": "Codex Operations Feature",
-    "canonicalKey": "codex operations",
+    "canonicalKey": "codex operation",
     "aliases": [],
     "kinds": [
       "page"
@@ -3454,34 +3605,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
-        "route": "/CodexOperationsFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
-        "route": "/CodexOperationsFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
-        "route": "/CodexOperationsFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
-        "route": "/CodexOperationsFeature",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/pages/CodexOperationsFeature.jsx",
         "route": "/CodexOperationsFeature",
@@ -3507,6 +3630,34 @@
         "path": "frontend/src/pages/CodexOperationsFeature.jsx",
         "route": "/CodexOperationsFeature",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/CodexOperationsFeature.jsx",
+        "route": "/CodexOperationsFeature",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -3580,7 +3731,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:115",
+        "path": "backend/src/routes/ai.js:136",
         "route": "/commodity-futures",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -3803,7 +3954,7 @@
   },
   {
     "name": "Community Reports Lacks AI Moderation Clustering",
-    "canonicalKey": "ai clustering community lacks moderation reports",
+    "canonicalKey": "ai clustering community lack moderation report",
     "aliases": [],
     "kinds": [
       "page"
@@ -3875,6 +4026,64 @@
         "sourceProject": "AIYieldPredictionMarketIntel",
         "path": "frontend/src/pages/Batch09/ComplianceAndTraceabilityReportingGapNon.jsx",
         "route": "/Batch09/ComplianceAndTraceabilityReportingGapNon",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/connector-failures",
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIFisheriesAquacultureManager",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:170",
+        "route": "/connector-failures",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -3976,7 +4185,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:153",
+        "path": "backend/src/routes/ai.js:174",
         "route": "/coop-marketing",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -4183,7 +4392,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:126",
+        "path": "backend/src/routes/ai.js:147",
         "route": "/crop-insurance",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -4269,7 +4478,7 @@
   },
   {
     "name": "Custom Views Page",
-    "canonicalKey": "custom views",
+    "canonicalKey": "custom view",
     "aliases": [],
     "kinds": [
       "page"
@@ -4325,6 +4534,20 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AICropDiseasePestDetection",
         "path": "frontend/src/pages/CustomViewsPage.js",
         "route": "/CustomViewsPage",
@@ -4350,20 +4573,6 @@
         "path": "frontend/src/pages/CustomViewsPage.js",
         "route": "/CustomViewsPage",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -4388,8 +4597,7 @@
       "AIMineralExplorationGeology",
       "AIMiningOperationsOptimizer",
       "AIWildlifeAntiPoachingOps",
-      "AIYieldPredictionMarketIntel",
-      "ai-low-pesticide-agriculture"
+      "AIYieldPredictionMarketIntel"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant",
@@ -4420,10 +4628,31 @@
       },
       {
         "kind": "page",
-        "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:50",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:88",
         "route": "/codex/custom-viz",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "client/src/App.js:385",
+        "route": "/codex/custom-viz",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "client/src/App.jsx:63",
+        "route": "/codex/custom-viz",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "frontend/src/App.js:45",
+        "route": "/codex/custom-viz",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -4452,34 +4681,6 @@
         "path": "frontend/src/App.js:55",
         "route": "/codex/custom-viz",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:88",
-        "route": "/codex/custom-viz",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "client/src/App.js:385",
-        "route": "/codex/custom-viz",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "client/src/App.jsx:63",
-        "route": "/codex/custom-viz",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "frontend/src/App.js:45",
-        "route": "/codex/custom-viz",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -4538,7 +4739,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:61",
+        "path": "frontend/src/App.tsx:57",
         "route": "/dashboard",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -4548,6 +4749,34 @@
         "path": "frontend/src/components/Layout.tsx:13",
         "route": "/dashboard",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/Dashboard.js",
+        "route": "/Dashboard",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "client/src/pages/Dashboard.js",
+        "route": "/Dashboard",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "client/src/pages/Dashboard.jsx",
+        "route": "/Dashboard",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "frontend/src/pages/Dashboard.js",
+        "route": "/Dashboard",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -4583,34 +4812,6 @@
         "path": "frontend/src/pages/Dashboard.js",
         "route": "/Dashboard",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/Dashboard.js",
-        "route": "/Dashboard",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "client/src/pages/Dashboard.js",
-        "route": "/Dashboard",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "client/src/pages/Dashboard.jsx",
-        "route": "/Dashboard",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "frontend/src/pages/Dashboard.js",
-        "route": "/Dashboard",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -4671,6 +4872,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/webhooks.js:58",
+        "route": "/:id/deliveries",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/webhooks.js:58",
         "route": "/:id/deliveries",
@@ -4682,13 +4890,6 @@
         "path": "backend/routes/webhooks.js:65",
         "route": "/:id/deliveries",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/webhooks.js:58",
-        "route": "/:id/deliveries",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -4720,7 +4921,7 @@
   },
   {
     "name": "Direct Commodity Futures Broker Integration",
-    "canonicalKey": "broker commodity direct futures integration",
+    "canonicalKey": "broker commodity direct future integration",
     "aliases": [],
     "kinds": [
       "api"
@@ -4746,7 +4947,7 @@
   },
   {
     "name": "Direct Commodity Futures Broker Integration Gap Non",
-    "canonicalKey": "broker commodity direct futures gap integration non",
+    "canonicalKey": "broker commodity direct future gap integration non",
     "aliases": [],
     "kinds": [
       "page"
@@ -4766,6 +4967,32 @@
         "sourceProject": "AIYieldPredictionMarketIntel",
         "path": "frontend/src/pages/Batch09/DirectCommodityFuturesBrokerIntegrationGapNon.jsx",
         "route": "/Batch09/DirectCommodityFuturesBrokerIntegrationGapNon",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Disease History",
+    "canonicalKey": "disease history",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/disease-history"
+    ],
+    "sourceProjects": [
+      "AICropDiseasePestDetection"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/featureConfig.js:315",
+        "route": "/disease-history",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -4799,14 +5026,11 @@
   {
     "name": "Diseases",
     "canonicalKey": "disease",
-    "aliases": [
-      "Disease History"
-    ],
+    "aliases": [],
     "kinds": [
       "page"
     ],
     "routes": [
-      "/disease-history",
       "/diseases"
     ],
     "sourceProjects": [
@@ -4820,10 +5044,10 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/featureConfig.js:315",
-        "route": "/disease-history",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "client/src/components/Layout.js:11",
+        "route": "/diseases",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -4831,13 +5055,6 @@
         "path": "frontend/src/featureConfig.js:6",
         "route": "/diseases",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "client/src/components/Layout.js:11",
-        "route": "/diseases",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -4914,6 +5131,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/attachments.js:50",
+        "route": "/:id/download",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/attachments.js:50",
         "route": "/:id/download",
@@ -4925,13 +5149,6 @@
         "path": "backend/routes/attachments.js:50",
         "route": "/:id/download",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/attachments.js:50",
-        "route": "/:id/download",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -5327,27 +5544,6 @@
     "evidence": [
       {
         "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:32",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/App.js:100",
-        "route": "/environmental-impacts",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/Dashboard.js:16",
-        "route": "/environmental-impacts",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "navigation",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/components/Sidebar.js:39",
         "route": "",
@@ -5369,17 +5565,38 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/EnvironmentalImpactsPage.js",
-        "route": "/EnvironmentalImpactsPage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/pages/EnvironmentalImpactsPage.js",
         "route": "/EnvironmentalImpactsPage",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:32",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/App.js:100",
+        "route": "/environmental-impacts",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/Dashboard.js:16",
+        "route": "/environmental-impacts",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/EnvironmentalImpactsPage.js",
+        "route": "/EnvironmentalImpactsPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -5406,27 +5623,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/routes/ai.js:414",
-        "route": "/environmental-risk-brief",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/App.js:114",
-        "route": "/ai/environmental-risk-brief",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/Dashboard.js:31",
-        "route": "/ai/environmental-risk-brief",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "backend/routes/ai.js:775",
         "route": "/environmental-risk-brief",
@@ -5445,6 +5641,27 @@
         "path": "frontend/src/pages/Dashboard.js:34",
         "route": "/ai/environmental-risk-brief",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/ai.js:414",
+        "route": "/environmental-risk-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/App.js:114",
+        "route": "/ai/environmental-risk-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/Dashboard.js:31",
+        "route": "/ai/environmental-risk-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -5470,6 +5687,49 @@
         "sourceProject": "AIYieldPredictionMarketIntel",
         "path": "backend/src/routes/customFeatures.js:90",
         "route": "/equipment-failure",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Evidence",
+    "canonicalKey": "evidence",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/evidence"
+    ],
+    "sourceProjects": [
+      "AIFisheriesAquacultureManager",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:95",
+        "route": "/cases/:id/evidence",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:171",
+        "route": "/cases/:id/evidence",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -5521,6 +5781,27 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/ai.js:700",
+        "route": "/executive-brief",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:117",
+        "route": "/ai/executive-brief",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/Dashboard.js:30",
+        "route": "/ai/executive-brief",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/ai.js:363",
         "route": "/executive-brief",
@@ -5560,27 +5841,6 @@
         "path": "frontend/src/pages/Dashboard.js:30",
         "route": "/ai/executive-brief",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/ai.js:700",
-        "route": "/executive-brief",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:117",
-        "route": "/ai/executive-brief",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/Dashboard.js:30",
-        "route": "/ai/executive-brief",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -5705,7 +5965,7 @@
   },
   {
     "name": "Farm Management Lacks AI Yield Forecasting Endpoint",
-    "canonicalKey": "ai endpoint farm forecasting lacks yield",
+    "canonicalKey": "ai endpoint farm forecasting lack yield",
     "aliases": [],
     "kinds": [
       "page"
@@ -5778,20 +6038,6 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/pages/FeaturePage.jsx",
-        "route": "/FeaturePage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/pages/FeaturePage.js",
-        "route": "/FeaturePage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIForestryTimberManagement",
         "path": "client/src/pages/FeaturePage.jsx",
         "route": "/FeaturePage",
@@ -5803,6 +6049,20 @@
         "path": "frontend/src/pages/FeaturePage.js",
         "route": "/FeaturePage",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/pages/FeaturePage.jsx",
+        "route": "/FeaturePage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/FeaturePage.js",
+        "route": "/FeaturePage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -5831,6 +6091,13 @@
     ],
     "evidence": [
       {
+        "kind": "model",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "backend/models/FeedManagement.js",
+        "route": "",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/ai.js:790",
@@ -5850,13 +6117,6 @@
         "path": "backend/routes/partnerStubs.js:56",
         "route": "/ivory-market/feed",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "backend/models/FeedManagement.js",
-        "route": "",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -5973,7 +6233,7 @@
   },
   {
     "name": "Gap Community Reports Lacks AI Moderation Clustering",
-    "canonicalKey": "ai clustering community gap lacks moderation reports",
+    "canonicalKey": "ai clustering community gap lack moderation report",
     "aliases": [],
     "kinds": [
       "page"
@@ -5999,7 +6259,7 @@
   },
   {
     "name": "Gap Farm Management Lacks AI Yield Forecasting Endpoint",
-    "canonicalKey": "ai endpoint farm forecasting gap lacks yield",
+    "canonicalKey": "ai endpoint farm forecasting gap lack yield",
     "aliases": [],
     "kinds": [
       "page"
@@ -6025,7 +6285,7 @@
   },
   {
     "name": "Gap Marketplace Expert Consultations Lack AI Driven Matching",
-    "canonicalKey": "ai consultations driven expert gap lack marketplace matching",
+    "canonicalKey": "ai consultation driven expert gap lack marketplace matching",
     "aliases": [],
     "kinds": [
       "page"
@@ -6077,7 +6337,7 @@
   },
   {
     "name": "Gap No Mobile Field Capture App Surfaces Beyond Rest API",
-    "canonicalKey": "api beyond capture field gap mobile no rest surfaces",
+    "canonicalKey": "api beyond capture field gap mobile no rest surface",
     "aliases": [],
     "kinds": [
       "page"
@@ -6155,7 +6415,7 @@
   },
   {
     "name": "Gap No Webhooks For Sensor Weather Pushes",
-    "canonicalKey": "for gap no pushe sensor weather webhooks",
+    "canonicalKey": "for gap no pushe sensor weather webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -6469,7 +6729,7 @@
   },
   {
     "name": "Geophysics Interpretation",
-    "canonicalKey": "geophysics interpretation",
+    "canonicalKey": "geophysic interpretation",
     "aliases": [],
     "kinds": [
       "api",
@@ -6635,7 +6895,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:141",
+        "path": "backend/server.js:142",
         "route": "/api/harvest-disease-window",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -6897,7 +7157,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:523",
+        "path": "backend/server.js:524",
         "route": "/api/ai/integrated-pest-management",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -6931,7 +7191,7 @@
   },
   {
     "name": "Integration With Agricultural Extension Services Cfs",
-    "canonicalKey": "agricultural cfs extension integration services with",
+    "canonicalKey": "agricultural cfs extension integration service with",
     "aliases": [],
     "kinds": [
       "page"
@@ -7064,7 +7324,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:50",
+        "path": "backend/src/routes/ai.js:71",
         "route": "/irrigation-optimize",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -7165,7 +7425,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:136",
+        "path": "backend/src/routes/ai.js:157",
         "route": "/land-polygon-optimize",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -7245,7 +7505,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:68",
+        "path": "backend/routes/auth.js:75",
         "route": "/login",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -7259,7 +7519,7 @@
       {
         "kind": "api",
         "sourceProject": "AIBeekeepingApiary",
-        "path": "backend/routes/auth.js:32",
+        "path": "backend/routes/auth.js:20",
         "route": "/login",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -7301,7 +7561,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:53",
+        "path": "frontend/src/App.tsx:49",
         "route": "/login",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -7328,92 +7588,8 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:101",
-        "route": "/api/auth/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/App.jsx:151",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/pages/Login.jsx",
-        "route": "/Login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/routes/auth.js:33",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/App.js:150",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/routes/auth.js:33",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/App.js:156",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/auth.js:8",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/App.js:58",
-        "route": "/login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/pages/Login.js",
-        "route": "/Login",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/LoginPage.js",
-        "route": "/LoginPage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/pages/LoginPage.js",
-        "route": "/LoginPage",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/auth.js:33",
+        "path": "backend/routes/auth.js:21",
         "route": "/login",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -7441,7 +7617,7 @@
       {
         "kind": "api",
         "sourceProject": "AIForestryTimberManagement",
-        "path": "server/index.js:171",
+        "path": "server/index.js:92",
         "route": "/api/auth/login",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -7455,7 +7631,7 @@
       {
         "kind": "api",
         "sourceProject": "AILivestockHealthMonitoring",
-        "path": "backend/routes/auth.js:6",
+        "path": "backend/routes/auth.js:14",
         "route": "/login",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -7486,6 +7662,90 @@
         "path": "client/src/pages/LoginPage.js",
         "route": "/LoginPage",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "backend/server.js:102",
+        "route": "/api/auth/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/App.jsx:151",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/pages/Login.jsx",
+        "route": "/Login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/auth.js:20",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/App.js:150",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/routes/auth.js:22",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/App.js:156",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/auth.js:10",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/App.js:58",
+        "route": "/login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/Login.js",
+        "route": "/Login",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/LoginPage.js",
+        "route": "/LoginPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/LoginPage.js",
+        "route": "/LoginPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -7520,6 +7780,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/notifications.js:56",
+        "route": "/mark-all-read",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/notifications.js:56",
         "route": "/mark-all-read",
@@ -7531,13 +7798,6 @@
         "path": "backend/routes/notifications.js:56",
         "route": "/mark-all-read",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/notifications.js:56",
-        "route": "/mark-all-read",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -7589,7 +7849,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:27",
+        "path": "backend/src/routes/ai.js:48",
         "route": "/market-trend-forecast",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -7630,7 +7890,7 @@
   },
   {
     "name": "Marketplace Expert Consultations Lack AI Driven Matching",
-    "canonicalKey": "ai consultations driven expert lack marketplace matching",
+    "canonicalKey": "ai consultation driven expert lack marketplace matching",
     "aliases": [],
     "kinds": [
       "page"
@@ -7672,8 +7932,11 @@
       "AICropDiseasePestDetection",
       "AIFisheriesAquacultureManager",
       "AIForestryTimberManagement",
+      "AILivestockHealthMonitoring",
       "AIMineralExplorationGeology",
+      "AIMiningOperationsOptimizer",
       "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel",
       "ai-low-pesticide-agriculture"
     ],
     "consolidatedFromApps": [
@@ -7685,49 +7948,35 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:110",
+        "path": "backend/routes/auth.js:117",
         "route": "/me",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "api",
         "sourceProject": "AIBeekeepingApiary",
-        "path": "backend/routes/auth.js:65",
+        "path": "backend/routes/auth.js:42",
+        "route": "/me",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "backend/src/routes/auth.js:42",
         "route": "/me",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "api",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "backend/routes/auth.js:23",
+        "path": "backend/routes/auth.js:24",
         "route": "/me",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "api",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:132",
-        "route": "/api/auth/me",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/routes/auth.js:67",
-        "route": "/me",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/routes/auth.js:67",
-        "route": "/me",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/auth.js:67",
+        "path": "backend/routes/auth.js:43",
         "route": "/me",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -7741,9 +7990,44 @@
       {
         "kind": "api",
         "sourceProject": "AIForestryTimberManagement",
-        "path": "server/index.js:186",
+        "path": "server/index.js:107",
         "route": "/api/auth/me",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "backend/routes/auth.js:50",
+        "route": "/me",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "backend/server.js:133",
+        "route": "/api/auth/me",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/auth.js:42",
+        "route": "/me",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/routes/auth.js:47",
+        "route": "/me",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/auth.js:40",
+        "route": "/me",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -7827,7 +8111,7 @@
   },
   {
     "name": "Mobile App Offline Field Mode Endpoints Gap Non",
-    "canonicalKey": "endpoints field gap mobile mode non offline",
+    "canonicalKey": "endpoint field gap mobile mode non offline",
     "aliases": [],
     "kinds": [
       "page"
@@ -7879,7 +8163,7 @@
   },
   {
     "name": "Multi Modal Yield Fusion Across Satellite Soil Sensors Weath",
-    "canonicalKey": "across fusion modal multi satellite sensors soil weath yield",
+    "canonicalKey": "across fusion modal multi satellite sensor soil weath yield",
     "aliases": [],
     "kinds": [
       "api"
@@ -7905,7 +8189,7 @@
   },
   {
     "name": "Multi Modal Yield Fusion Across Satellite Soil Sensors Weath Gap AI",
-    "canonicalKey": "across ai fusion gap modal multi satellite sensors soil weath yield",
+    "canonicalKey": "across ai fusion gap modal multi satellite sensor soil weath yield",
     "aliases": [],
     "kinds": [
       "page"
@@ -7931,7 +8215,7 @@
   },
   {
     "name": "Multi Modal Yield Modeling Satellite Soil Sensors Weather Hi Cfs",
-    "canonicalKey": "cfs hi modal modeling multi satellite sensors soil weather yield",
+    "canonicalKey": "cfs hi modal modeling multi satellite sensor soil weather yield",
     "aliases": [],
     "kinds": [
       "page"
@@ -8205,7 +8489,7 @@
   },
   {
     "name": "No Mobile Field Capture App Surfaces Beyond Rest API",
-    "canonicalKey": "api beyond capture field mobile no rest surfaces",
+    "canonicalKey": "api beyond capture field mobile no rest surface",
     "aliases": [],
     "kinds": [
       "page"
@@ -8283,7 +8567,7 @@
   },
   {
     "name": "No Webhooks For Sensor Weather Pushes",
-    "canonicalKey": "for no pushe sensor weather webhooks",
+    "canonicalKey": "for no pushe sensor weather webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -8329,6 +8613,55 @@
         "sourceProject": "AICropDiseasePestDetection",
         "path": "backend/aiAdvanced.js:407",
         "route": "/optimize-harvest-timing",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Outbox",
+    "canonicalKey": "outbox",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/outbox",
+      "/outbox"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:332",
+        "route": "/outbox",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:352",
+        "route": "/cases/:id/outbox",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:332",
+        "route": "/outbox",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:352",
+        "route": "/cases/:id/outbox",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -8541,7 +8874,7 @@
   },
   {
     "name": "Partners J Vs",
-    "canonicalKey": "j partners vs",
+    "canonicalKey": "j partner vs",
     "aliases": [],
     "kinds": [
       "navigation"
@@ -8776,6 +9109,20 @@
     ],
     "evidence": [
       {
+        "kind": "api",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "server/extensions.js:209",
+        "route": "/api/ext/permits",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "server/extensions.js:223",
+        "route": "/api/ext/permits",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/components/Sidebar.js:31",
@@ -8795,20 +9142,6 @@
         "path": "frontend/src/pages/Dashboard.js:15",
         "route": "/permits",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "server/extensions.js:209",
-        "route": "/api/ext/permits",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "server/extensions.js:223",
-        "route": "/api/ext/permits",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -8867,7 +9200,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:37",
+        "path": "backend/src/routes/ai.js:58",
         "route": "/pest-outbreak-prediction",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -8926,7 +9259,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:97",
+        "path": "backend/src/routes/ai.js:118",
         "route": "/pest-vision-detect",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
@@ -9026,6 +9359,49 @@
     ]
   },
   {
+    "name": "Policy",
+    "canonicalKey": "policy",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/policy"
+    ],
+    "sourceProjects": [
+      "AIFisheriesAquacultureManager",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:41",
+        "route": "/policy",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/policy",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/policy",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "Predict Yield",
     "canonicalKey": "predict yield",
     "aliases": [],
@@ -9053,7 +9429,7 @@
   },
   {
     "name": "Predictive Equipment Failure With Parts Pre Ordering Cfs",
-    "canonicalKey": "cfs equipment failure ordering parts pre predictive with",
+    "canonicalKey": "cfs equipment failure ordering part pre predictive with",
     "aliases": [],
     "kinds": [
       "page"
@@ -9346,6 +9722,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/notifications.js:45",
+        "route": "/:id/read",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/notifications.js:45",
         "route": "/:id/read",
@@ -9357,13 +9740,6 @@
         "path": "backend/routes/notifications.js:45",
         "route": "/:id/read",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/notifications.js:45",
-        "route": "/:id/read",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -9527,6 +9903,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/ai.js:579",
+        "route": "/samples",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/ai.js:261",
         "route": "/samples",
@@ -9538,19 +9921,12 @@
         "path": "backend/routes/ai.js:554",
         "route": "/samples",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/ai.js:579",
-        "route": "/samples",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
   {
     "name": "Samples Inventory",
-    "canonicalKey": "inventory samples",
+    "canonicalKey": "inventory sample",
     "aliases": [
       "Samples Inventory Page"
     ],
@@ -9892,7 +10268,7 @@
   },
   {
     "name": "Species Id From Image",
-    "canonicalKey": "from id image species",
+    "canonicalKey": "from id image specy",
     "aliases": [],
     "kinds": [
       "api",
@@ -10054,6 +10430,13 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/SuppliesPage.js",
+        "route": "/SuppliesPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/components/Sidebar.js:35",
@@ -10073,13 +10456,6 @@
         "path": "frontend/src/pages/Dashboard.js:19",
         "route": "/supplies",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/pages/SuppliesPage.js",
-        "route": "/SuppliesPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
@@ -10170,7 +10546,7 @@
   },
   {
     "name": "Supply Chain Risk Modeling Harvest To Market Delays Cfs",
-    "canonicalKey": "cfs chain delays harvest market modeling risk supply to",
+    "canonicalKey": "cfs chain delay harvest market modeling risk supply to",
     "aliases": [],
     "kinds": [
       "page"
@@ -10314,6 +10690,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/webhooks.js:48",
+        "route": "/test",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/webhooks.js:48",
         "route": "/test",
@@ -10325,13 +10708,6 @@
         "path": "backend/routes/webhooks.js:55",
         "route": "/test",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/webhooks.js:48",
-        "route": "/test",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -10405,7 +10781,7 @@
   },
   {
     "name": "Training Records",
-    "canonicalKey": "training",
+    "canonicalKey": "record training",
     "aliases": [
       "Training Records Page"
     ],
@@ -10450,6 +10826,104 @@
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/pages/TrainingRecordsPage.js",
         "route": "/TrainingRecordsPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Transition",
+    "canonicalKey": "transition",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/transition",
+      "/:planRef/transition",
+      "/:programRef/transition",
+      "/api/ext/permits/:id/transition",
+      "/cases/:id/transitions",
+      "/observations/:id/transition",
+      "/orders/:id/transitions"
+    ],
+    "sourceProjects": [
+      "AIAquacultureFishFarm",
+      "AICropDiseasePestDetection",
+      "AIFisheriesAquacultureManager",
+      "AIForestryTimberManagement",
+      "AIMineralExplorationGeology",
+      "AIMiningOperationsOptimizer",
+      "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel",
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/aquaculture-fish-farm",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "backend/src/routes/operationsWorkflow.js:3",
+        "route": "/:planRef/transition",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:310",
+        "route": "/orders/:id/transitions",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/governedOperations.js:4",
+        "route": "/observations/:id/transition",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/governance/routerFactory.js:128",
+        "route": "/cases/:id/transitions",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "server/extensions.js:230",
+        "route": "/api/ext/permits/:id/transition",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "backend/routes/governedCases.js:50",
+        "route": "/:id/transition",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/explorationWorkflow.js:3",
+        "route": "/:programRef/transition",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:251",
+        "route": "/cases/:id/transitions",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:251",
+        "route": "/cases/:id/transitions",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -10520,6 +10994,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/routes/notifications.js:21",
+        "route": "/unread",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "backend/routes/notifications.js:21",
         "route": "/unread",
@@ -10531,13 +11012,6 @@
         "path": "backend/routes/notifications.js:21",
         "route": "/unread",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/notifications.js:21",
-        "route": "/unread",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -10683,27 +11157,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/routes/ai.js:800",
-        "route": "/vendor-quality-score",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/App.js:125",
-        "route": "/ai/vendor-quality-score",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/pages/Dashboard.js:39",
-        "route": "/ai/vendor-quality-score",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "backend/routes/ai.js:868",
         "route": "/vendor-quality-score",
@@ -10722,6 +11175,27 @@
         "path": "frontend/src/pages/Dashboard.js:39",
         "route": "/ai/vendor-quality-score",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/routes/ai.js:800",
+        "route": "/vendor-quality-score",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/App.js:125",
+        "route": "/ai/vendor-quality-score",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/Dashboard.js:39",
+        "route": "/ai/vendor-quality-score",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -10896,7 +11370,7 @@
   },
   {
     "name": "Weapons Recovered",
-    "canonicalKey": "recovered weapons",
+    "canonicalKey": "recovered weapon",
     "aliases": [
       "Weapons Recovered Page"
     ],
@@ -11083,6 +11557,27 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/WebhooksPage.js",
+        "route": "/WebhooksPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:142",
+        "route": "/webhooks",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/WebhooksPage.js",
+        "route": "/WebhooksPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
         "path": "backend/aiAdvanced.js:309",
@@ -11112,20 +11607,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:142",
-        "route": "/webhooks",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/pages/WebhooksPage.js",
-        "route": "/WebhooksPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/pages/WebhooksPage.js",
         "route": "/WebhooksPage",
@@ -11137,13 +11618,6 @@
         "path": "frontend/src/pages/WebhooksPage.js",
         "route": "/WebhooksPage",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/pages/WebhooksPage.js",
-        "route": "/WebhooksPage",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -11178,7 +11652,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:648",
+        "path": "backend/server.js:649",
         "route": "/api/ai/yield-forecast",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
