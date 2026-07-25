@@ -11,12 +11,12 @@
     "AIWildlifeAntiPoachingOps",
     "AIYieldPredictionMarketIntel"
   ],
-  "featureCount": 301,
-  "candidateFeatureCount": 390,
-  "eliminatedSimilarFeatures": 89,
-  "evidenceCount": 771,
-  "aiPageCount": 39,
-  "sourceAIPageCount": 46,
+  "featureCount": 332,
+  "candidateFeatureCount": 401,
+  "eliminatedSimilarFeatures": 69,
+  "evidenceCount": 815,
+  "aiPageCount": 42,
+  "sourceAIPageCount": 43,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 41,
     "seededRows": 615
   },
-  "visibleFeatureCount": 101,
+  "visibleFeatureCount": 114,
   "featureVisibilityMode": "seeded-or-ai"
 }

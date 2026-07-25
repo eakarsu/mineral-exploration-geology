@@ -3,7 +3,7 @@
 Industry: **Agriculture & Natural Resources**  
 Specialization: **Mineral Exploration Geology**
 
-This standalone application consolidates source-backed capabilities into 301 optimized features, including 101 visible data-backed or AI-enabled views. Its public demo SQLite database contains 615 sanitized source rows across 41 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 332 optimized features, including 114 visible data-backed or AI-enabled views. Its public demo SQLite database contains 615 sanitized source rows across 41 imported tables and 120 operational workflow records.
 
 ## Run locally
 

@@ -38,9 +38,11 @@
     "canonicalKey": "advisory agronomist ai chat for",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/Batch09/AiAdvisoryChatForAgronomistsGapAi",
       "/ai-advisory-chat-for-agronomists"
     ],
     "sourceProjects": [
@@ -50,6 +52,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/Batch09/AiAdvisoryChatForAgronomistsGapAi.jsx:1",
+        "route": "/Batch09/AiAdvisoryChatForAgronomistsGapAi",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
@@ -114,11 +123,42 @@
   {
     "name": "AI Anomaly Cluster",
     "canonicalKey": "ai anomaly cluster",
-    "aliases": [
-      "AI Anomaly Cluster Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/anomaly-cluster"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIAnomalyClusterPage.js",
+        "route": "/ai/anomaly-cluster",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:52",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Anomaly Cluster Page",
+    "canonicalKey": "ai anomaly cluster",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -131,13 +171,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:52",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -178,9 +211,12 @@
     "canonicalKey": "ai anomaly assay narrator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/assay-anomaly-narrate"
+    ],
     "sourceProjects": [
       "AIMineralExplorationGeology"
     ],
@@ -188,6 +224,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIAssayAnomalyNarratePage.js",
+        "route": "/ai/assay-anomaly-narrate",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
@@ -200,11 +243,42 @@
   {
     "name": "AI Assay Trend",
     "canonicalKey": "ai assay trend",
-    "aliases": [
-      "AI Assay Trend Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/assay-trend"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIAssayTrendPage.js",
+        "route": "/ai/assay-trend",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:54",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Assay Trend Page",
+    "canonicalKey": "ai assay trend",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -217,13 +291,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:54",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -294,13 +361,70 @@
     ]
   },
   {
+    "name": "AI Camera Trap Image Classify",
+    "canonicalKey": "ai camera classify image trap",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/camera-trap-image-classify"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AICameraTrapClassifyPage.js",
+        "route": "/ai/camera-trap-image-classify",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Communication Plan",
     "canonicalKey": "ai communication plan",
-    "aliases": [
-      "AI Communication Plan Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/communication-plan"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AICommunicationPlanPage.js",
+        "route": "/ai/communication-plan",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:62",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Communication Plan Page",
+    "canonicalKey": "ai communication plan",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -314,13 +438,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:62",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/pages/AICommunicationPlanPage.js",
@@ -332,11 +449,42 @@
   {
     "name": "AI Court Case Summary",
     "canonicalKey": "ai case court summary",
-    "aliases": [
-      "AI Court Case Summary Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/court-case-summary"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AICourtCaseSummaryPage.js",
+        "route": "/ai/court-case-summary",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:68",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Court Case Summary Page",
+    "canonicalKey": "ai case court summary",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -349,13 +497,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:68",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -396,9 +537,12 @@
     "canonicalKey": "ai donor impact report",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/donor-impact-report"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -406,6 +550,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIDonorImpactPage.js",
+        "route": "/ai/donor-impact-report",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -418,11 +569,42 @@
   {
     "name": "AI Drill Target Rank",
     "canonicalKey": "ai drill rank target",
-    "aliases": [
-      "AI Drill Target Rank Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/drill-target-rank"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIDrillTargetRankPage.js",
+        "route": "/ai/drill-target-rank",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:53",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Drill Target Rank Page",
+    "canonicalKey": "ai drill rank target",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -436,13 +618,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:53",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/pages/AIDrillTargetRankPage.js",
@@ -454,11 +629,42 @@
   {
     "name": "AI Drone Flight Plan",
     "canonicalKey": "ai drone flight plan",
-    "aliases": [
-      "AI Drone Flight Plan Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/drone-flight-plan"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIDroneFlightPlanPage.js",
+        "route": "/ai/drone-flight-plan",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:60",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Drone Flight Plan Page",
+    "canonicalKey": "ai drone flight plan",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -471,13 +677,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:60",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -540,6 +739,32 @@
     ]
   },
   {
+    "name": "AI Environmental Risk Brief",
+    "canonicalKey": "ai brief environmental risk",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/environmental-risk-brief"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIEnvironmentalRiskPage.js",
+        "route": "/ai/environmental-risk-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Equipment Maintenance",
     "canonicalKey": "ai equipment maintenance",
     "aliases": [],
@@ -550,21 +775,12 @@
       "/AIEquipmentMaintenance"
     ],
     "sourceProjects": [
-      "AIForestryTimberManagement",
       "AIYieldPredictionMarketIntel"
     ],
     "consolidatedFromApps": [
-      "agriculture-natural-resources/aquaculture-fish-farm",
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "client/src/pages/AIEquipmentMaintenance.jsx",
-        "route": "/AIEquipmentMaintenance",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
       {
         "kind": "page",
         "sourceProject": "AIYieldPredictionMarketIntel",
@@ -577,11 +793,57 @@
   {
     "name": "AI Executive Brief",
     "canonicalKey": "ai brief executive",
-    "aliases": [
-      "AI Executive Brief Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/executive-brief"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology",
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
+        "route": "/ai/executive-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:66",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
+        "route": "/ai/executive-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:67",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Executive Brief Page",
+    "canonicalKey": "ai brief executive",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -600,13 +862,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:48",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIExecutiveBriefPage.js",
@@ -614,32 +869,11 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/components/Sidebar.js:54",
-        "route": "",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "frontend/src/pages/AIExecutiveBriefPage.js",
         "route": "/AIExecutiveBriefPage",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:66",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:67",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "page",
@@ -660,11 +894,42 @@
   {
     "name": "AI Exploration Budget",
     "canonicalKey": "ai budget exploration",
-    "aliases": [
-      "AI Exploration Budget Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/exploration-budget"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIExplorationBudgetPage.js",
+        "route": "/ai/exploration-budget",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:62",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Exploration Budget Page",
+    "canonicalKey": "ai budget exploration",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -677,13 +942,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:62",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -730,13 +988,70 @@
     ]
   },
   {
+    "name": "AI Geochem Pathfinder Detect",
+    "canonicalKey": "ai detect geochem pathfinder",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/geochem-pathfinder-detect"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIGeochemPathfinderPage.js",
+        "route": "/ai/geochem-pathfinder-detect",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Geologist Shift Plan",
     "canonicalKey": "ai geologist plan shift",
-    "aliases": [
-      "AI Geologist Shift Plan Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/geologist-shift-plan"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIGeologistShiftPlanPage.js",
+        "route": "/ai/geologist-shift-plan",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:60",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Geologist Shift Plan Page",
+    "canonicalKey": "ai geologist plan shift",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -749,13 +1064,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:60",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -790,6 +1098,32 @@
     ]
   },
   {
+    "name": "AI Geophysics Interpretation",
+    "canonicalKey": "ai geophysic interpretation",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/geophysics-interpretation"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIGeophysicsInterpretationPage.js",
+        "route": "/ai/geophysics-interpretation",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Geophysics Interpretation Page",
     "canonicalKey": "ai geophysic interpretation",
     "aliases": [],
@@ -818,11 +1152,42 @@
   {
     "name": "AI Hot Zone Predict",
     "canonicalKey": "ai hot predict zone",
-    "aliases": [
-      "AI Hot Zone Predict Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/hot-zone-predict"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIHotZonePredictPage.js",
+        "route": "/ai/hot-zone-predict",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:53",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Hot Zone Predict Page",
+    "canonicalKey": "ai hot predict zone",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -835,13 +1200,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:53",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -888,6 +1246,32 @@
     ]
   },
   {
+    "name": "AI Incident Narrator From Ranger Notes",
+    "canonicalKey": "ai from incident narrator note ranger",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/incident-narrator"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIIncidentNarratorPage.js",
+        "route": "/ai/incident-narrator",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Indigenous Engagement Page",
     "canonicalKey": "ai engagement indigenous",
     "aliases": [],
@@ -909,6 +1293,32 @@
         "sourceProject": "AIMineralExplorationGeology",
         "path": "frontend/src/pages/AIIndigenousEngagementPage.js",
         "route": "/AIIndigenousEngagementPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Indigenous Engagement Plan",
+    "canonicalKey": "ai engagement indigenous plan",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/indigenous-engagement-plan"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIIndigenousEngagementPage.js",
+        "route": "/ai/indigenous-engagement-plan",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -940,11 +1350,42 @@
   {
     "name": "AI Intel Report Summarize",
     "canonicalKey": "ai intel report summarize",
-    "aliases": [
-      "AI Intel Report Summarize Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/intel-report-summarize"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIIntelReportSummarizePage.js",
+        "route": "/ai/intel-report-summarize",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:57",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Intel Report Summarize Page",
+    "canonicalKey": "ai intel report summarize",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -957,13 +1398,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:57",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1002,11 +1436,42 @@
   {
     "name": "AI Jurisdictional Risk",
     "canonicalKey": "ai jurisdictional risk",
-    "aliases": [
-      "AI Jurisdictional Risk Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/jurisdictional-risk"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIJurisdictionalRiskPage.js",
+        "route": "/ai/jurisdictional-risk",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:74",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Jurisdictional Risk Page",
+    "canonicalKey": "ai jurisdictional risk",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1019,13 +1484,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:74",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -1040,9 +1498,12 @@
     "canonicalKey": "ai classifier lithology",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/lithology-classify"
+    ],
     "sourceProjects": [
       "AIMineralExplorationGeology"
     ],
@@ -1050,6 +1511,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AILithologyClassifyPage.js",
+        "route": "/ai/lithology-classify",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
@@ -1114,11 +1582,42 @@
   {
     "name": "AI Multi Patrol Optimize",
     "canonicalKey": "ai multi optimize patrol",
-    "aliases": [
-      "AI Multi Patrol Optimize Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/multi-patrol-optimize"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIMultiPatrolOptimizePage.js",
+        "route": "/ai/multi-patrol-optimize",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:52",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Multi Patrol Optimize Page",
+    "canonicalKey": "ai multi optimize patrol",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1131,13 +1630,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:52",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1178,9 +1670,12 @@
     "canonicalKey": "101 43 ai ni summary",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/ndp-43-101-summary"
+    ],
     "sourceProjects": [
       "AIMineralExplorationGeology"
     ],
@@ -1188,6 +1683,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AINdp43101SummaryPage.js",
+        "route": "/ai/ndp-43-101-summary",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
@@ -1234,13 +1736,70 @@
     ]
   },
   {
+    "name": "AI Partner Pitch Draft",
+    "canonicalKey": "ai draft partner pitch",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/partner-pitch-draft"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIPartnerPitchPage.js",
+        "route": "/ai/partner-pitch-draft",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Patrol Dispatch",
     "canonicalKey": "ai dispatch patrol",
-    "aliases": [
-      "AI Patrol Dispatch Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/patrol-dispatch"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIPatrolDispatchPage.js",
+        "route": "/ai/patrol-dispatch",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:51",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Patrol Dispatch Page",
+    "canonicalKey": "ai dispatch patrol",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1254,13 +1813,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:51",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/pages/AIPatrolDispatchPage.js",
@@ -1272,11 +1824,42 @@
   {
     "name": "AI Permit Readiness",
     "canonicalKey": "ai permit readiness",
-    "aliases": [
-      "AI Permit Readiness Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/permit-readiness"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIPermitReadinessPage.js",
+        "route": "/ai/permit-readiness",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:70",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Permit Readiness Page",
+    "canonicalKey": "ai permit readiness",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1289,13 +1872,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:70",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
@@ -1336,9 +1912,12 @@
     "canonicalKey": "ai analyze pattern poacher",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/poacher-pattern-analyze"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1346,6 +1925,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIPoacherPatternPage.js",
+        "route": "/ai/poacher-pattern-analyze",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1412,9 +1998,12 @@
     "canonicalKey": "ai prospectivity scorer",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/prospectivity-score"
+    ],
     "sourceProjects": [
       "AIMineralExplorationGeology"
     ],
@@ -1422,6 +2011,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIProspectivityScorePage.js",
+        "route": "/ai/prospectivity-score",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIMineralExplorationGeology",
@@ -1436,9 +2032,12 @@
     "canonicalKey": "ai brief ranger safety",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/ranger-safety-brief"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1446,6 +2045,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIRangerSafetyPage.js",
+        "route": "/ai/ranger-safety-brief",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1477,6 +2083,32 @@
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/pages/AIRangerSafetyPage.js",
         "route": "/AIRangerSafetyPage",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Resource Block Confidence",
+    "canonicalKey": "ai block confidence resource",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/resource-block-confidence"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIResourceBlockConfidencePage.js",
+        "route": "/ai/resource-block-confidence",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -1544,13 +2176,42 @@
     ]
   },
   {
+    "name": "AI Resource Statement Draft",
+    "canonicalKey": "ai draft resource statement",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/resource-statement-draft"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIResourceStatementPage.js",
+        "route": "/ai/resource-statement-draft",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "AI Snare Density Heatmap",
     "canonicalKey": "ai density heatmap snare",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/snare-density-heatmap"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1558,6 +2219,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AISnareHeatmapPage.js",
+        "route": "/ai/snare-density-heatmap",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1596,11 +2264,42 @@
   {
     "name": "AI Snare Prevalence Forecast",
     "canonicalKey": "ai forecast prevalence snare",
-    "aliases": [
-      "AI Snare Prevalence Forecast Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/snare-prevalence-forecast"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AISnarePrevalenceForecastPage.js",
+        "route": "/ai/snare-prevalence-forecast",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:55",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Snare Prevalence Forecast Page",
+    "canonicalKey": "ai forecast prevalence snare",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1613,13 +2312,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:55",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1660,9 +2352,12 @@
     "canonicalKey": "ai from id image specy",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/species-id-from-image"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1670,6 +2365,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AISpeciesIdPage.js",
+        "route": "/ai/species-id-from-image",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1745,24 +2447,25 @@
     "canonicalKey": "ai plan resupply supply",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/supply-resupply-plan"
+    ],
     "sourceProjects": [
-      "AIBeekeepingApiary",
       "AIWildlifeAntiPoachingOps"
     ],
     "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant",
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:53",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AISupplyResupplyPage.js",
+        "route": "/ai/supply-resupply-plan",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "navigation",
@@ -1778,9 +2481,12 @@
     "canonicalKey": "ai analysis gap training",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/training-gap-analysis"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1788,6 +2494,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AITrainingGapPage.js",
+        "route": "/ai/training-gap-analysis",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1826,11 +2539,42 @@
   {
     "name": "AI Vehicle Routing",
     "canonicalKey": "ai routing vehicle",
-    "aliases": [
-      "AI Vehicle Routing Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/vehicle-routing"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIVehicleRoutingPage.js",
+        "route": "/ai/vehicle-routing",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/components/Sidebar.js:61",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Vehicle Routing Page",
+    "canonicalKey": "ai routing vehicle",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1843,13 +2587,6 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "frontend/src/components/Sidebar.js:61",
-        "route": "",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1864,9 +2601,12 @@
     "canonicalKey": "ai quality score vendor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/vendor-quality-score"
+    ],
     "sourceProjects": [
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1874,6 +2614,13 @@
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIVendorQualityPage.js",
+        "route": "/ai/vendor-quality-score",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWildlifeAntiPoachingOps",
@@ -1886,11 +2633,42 @@
   {
     "name": "AI Vendor Quote Compare",
     "canonicalKey": "ai compare quote vendor",
-    "aliases": [
-      "AI Vendor Quote Compare Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/vendor-quote-compare"
+    ],
+    "sourceProjects": [
+      "AIMineralExplorationGeology"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/pages/AIVendorQuoteComparePage.js",
+        "route": "/ai/vendor-quote-compare",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "frontend/src/components/Sidebar.js:61",
+        "route": "",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "AI Vendor Quote Compare Page",
+    "canonicalKey": "ai compare quote vendor",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -1906,13 +2684,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:58",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIVendorQuoteComparePage.js",
@@ -1920,17 +2691,36 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
-        "kind": "navigation",
+        "kind": "page",
         "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/components/Sidebar.js:61",
-        "route": "",
+        "path": "frontend/src/pages/AIVendorQuoteComparePage.js",
+        "route": "/AIVendorQuoteComparePage",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
+      }
+    ]
+  },
+  {
+    "name": "AI Weather Impact On Patrols",
+    "canonicalKey": "ai impact on patrol weather",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/weather-impact-patrol"
+    ],
+    "sourceProjects": [
+      "AIWildlifeAntiPoachingOps"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "frontend/src/pages/AIVendorQuoteComparePage.js",
-        "route": "/AIVendorQuoteComparePage",
+        "kind": "ai-page",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "frontend/src/pages/AIWeatherImpactPage.js",
+        "route": "/ai/weather-impact-patrol",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -9428,6 +10218,32 @@
     ]
   },
   {
+    "name": "Predictive Equipment Failure With Parts Pre Ordering",
+    "canonicalKey": "equipment failure ordering part pre predictive with",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/Batch09/PredictiveEquipmentFailureWithPartsPreOrderingCfs"
+    ],
+    "sourceProjects": [
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/pages/Batch09/PredictiveEquipmentFailureWithPartsPreOrderingCfs.jsx:1",
+        "route": "/Batch09/PredictiveEquipmentFailureWithPartsPreOrderingCfs",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
     "name": "Predictive Equipment Failure With Parts Pre Ordering Cfs",
     "canonicalKey": "cfs equipment failure ordering part pre predictive with",
     "aliases": [],
@@ -10236,6 +11052,53 @@
         "sourceProject": "AIWildlifeAntiPoachingOps",
         "path": "frontend/src/App.js:131",
         "route": "/ai/snare-prevalence-forecast",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Soil Amendment",
+    "canonicalKey": "amendment soil",
+    "aliases": [
+      "Soil Amendment Page"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/SoilAmendmentPage",
+      "/ai/soil-amendment",
+      "/soil-amendment"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/SoilAmendmentPage.jsx",
+        "route": "/SoilAmendmentPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/ai.js:84",
+        "route": "/soil-amendment",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/App.js:70",
+        "route": "/ai/soil-amendment",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
@@ -11661,6 +12524,53 @@
         "sourceProject": "AIYieldPredictionMarketIntel",
         "path": "backend/src/routes/customViews.js:14",
         "route": "/yield-forecast",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      }
+    ]
+  },
+  {
+    "name": "Yield Prediction",
+    "canonicalKey": "prediction yield",
+    "aliases": [
+      "Yield Prediction Page"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/YieldPredictionPage",
+      "/ai/yield-prediction",
+      "/yield-prediction"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant",
+      "AIYieldPredictionMarketIntel"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/mineral-exploration-geology"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/YieldPredictionPage.jsx",
+        "route": "/YieldPredictionPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/ai.js:31",
+        "route": "/yield-prediction",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "frontend/src/App.js:66",
+        "route": "/ai/yield-prediction",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
